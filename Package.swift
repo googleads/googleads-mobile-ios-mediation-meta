@@ -51,7 +51,7 @@ let package = Package(
     .binaryTarget(
       name: "MetaAdapter",
       url:
-        "https://dl.google.com/googleadmobadssdk/mediation/ios/meta/MetaAdapter-6.22.1.0.zip",
+        "https://dl.google.com/googleadmobadssdk/mediation/ios/meta/MetaAdapter-6.22.1.1.zip",
       checksum: "2e4d7f610aaf9461b4a06b73dd73b8bd4828989a7b96c7468475aeaf102ce177"
     ),
   ]
