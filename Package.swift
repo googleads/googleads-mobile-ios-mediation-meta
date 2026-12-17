@@ -52,7 +52,7 @@ let package = Package(
       name: "MetaAdapter",
       url:
         "https://dl.google.com/googleadmobadssdk/mediation/ios/meta/MetaAdapter-6.22.1.1.zip",
-      checksum: "2e4d7f610aaf9461b4a06b73dd73b8bd4828989a7b96c7468475aeaf102ce177"
+      checksum: "d096e11423413e2a87f5f355344b89ccc2ebe2254a9b15b7d79f79742b8f2e74"
     ),
   ]
 )
